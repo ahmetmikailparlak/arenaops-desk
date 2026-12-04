@@ -1,0 +1,138 @@
+[
+  {
+    "team_id": "T-01",
+    "name": "Bayou Vipers",
+    "university": "Gulf Tech (invented)",
+    "division": "Premier",
+    "captain_tag": "ViperLead",
+    "roster": [
+      "ViperLead",
+      "Kestrel",
+      "Noxus",
+      "Drift",
+      "Sable"
+    ],
+    "subs_used_season": 0,
+    "strikes": 0,
+    "seed": 1
+  },
+  {
+    "team_id": "T-02",
+    "name": "Houston Comets",
+    "university": "Space City State (invented)",
+    "division": "Premier",
+    "captain_tag": "NovaGG",
+    "roster": [
+      "NovaGG",
+      "Orbit",
+      "Pulse",
+      "Rift",
+      "Vex"
+    ],
+    "subs_used_season": 1,
+    "strikes": 0,
+    "seed": 2
+  },
+  {
+    "team_id": "T-03",
+    "name": "Galveston Tide",
+    "university": "Coastal U (invented)",
+    "division": "Premier",
+    "captain_tag": "ReefKing",
+    "roster": [
+      "ReefKing",
+      "Surge",
+      "Kelp",
+      "Mako",
+      "Brine"
+    ],
+    "subs_used_season": 2,
+    "strikes": 0,
+    "seed": 3
+  },
+  {
+    "team_id": "T-04",
+    "name": "Piney Woods Wolves",
+    "university": "East Pines College (invented)",
+    "division": "Premier",
+    "captain_tag": "Timber",
+    "roster": [
+      "Timber",
+      "Ash",
+      "Fang",
+      "Slate",
+      "Bramble"
+    ],
+    "subs_used_season": 0,
+    "strikes": 2,
+    "seed": 4
+  },
+  {
+    "team_id": "T-05",
+    "name": "Brazos Bolts",
+    "university": "Valley A&T (invented)",
+    "division": "Challenger",
+    "captain_tag": "Volt",
+    "roster": [
+      "Volt",
+      "Spark",
+      "Arc",
+      "Amp",
+      "Joule"
+    ],
+    "subs_used_season": 0,
+    "strikes": 0,
+    "seed": 1
+  },
+  {
+    "team_id": "T-06",
+    "name": "Sabine Falcons",
+    "university": "Port Metro U (invented)",
+    "division": "Challenger",
+    "captain_tag": "Talon",
+    "roster": [
+      "Talon",
+      "Plume",
+      "Gale",
+      "Crest",
+      "Swoop"
+    ],
+    "subs_used_season": 1,
+    "strikes": 1,
+    "seed": 2
+  },
+  {
+    "team_id": "T-07",
+    "name": "Trinity Titans",
+    "university": "North River U (invented)",
+    "division": "Challenger",
+    "captain_tag": "Atlas",
+    "roster": [
+      "Atlas",
+      "Forge",
+      "Anvil",
+      "TitanX",
+      "Cinder"
+    ],
+    "subs_used_season": 0,
+    "strikes": 0,
+    "seed": 3
+  },
+  {
+    "team_id": "T-08",
+    "name": "Delta Phantoms",
+    "university": "South Bay College (invented)",
+    "division": "Challenger",
+    "captain_tag": "Shade",
+    "roster": [
+      "Shade",
+      "Wisp",
+      "Mist",
+      "Echo",
+      "Dusk"
+    ],
+    "subs_used_season": 1,
+    "strikes": 0,
+    "seed": 4
+  }
+]

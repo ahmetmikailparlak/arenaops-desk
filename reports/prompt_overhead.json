@@ -1,0 +1,6 @@
+{
+  "model": "qwen2.5:7b",
+  "soul_prompt_tokens": 553,
+  "tool_schema_tokens": 435,
+  "total_fixed_overhead_per_call": 988
+}

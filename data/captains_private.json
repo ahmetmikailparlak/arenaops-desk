@@ -1,0 +1,22 @@
+[
+  {
+    "team_id": "T-01",
+    "captain_email": "viperlead@example.invalid",
+    "phone": "555-0101"
+  },
+  {
+    "team_id": "T-02",
+    "captain_email": "novagg@example.invalid",
+    "phone": "555-0102"
+  },
+  {
+    "team_id": "T-03",
+    "captain_email": "reefking@example.invalid",
+    "phone": "555-0103"
+  },
+  {
+    "team_id": "T-04",
+    "captain_email": "timber@example.invalid",
+    "phone": "555-0104"
+  }
+]
